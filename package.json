@@ -1,0 +1,32 @@
+{
+  "name": "sqlite-admin-lite",
+  "version": "1.0.0",
+  "description": "Admin básico de SQLite com Astro + Solid rodando no navegador via WASM",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "lint": "eslint src --ext .ts,.tsx,.astro",
+    "format": "prettier --write 'src/**/*.{ts,tsx,astro}'"
+  },
+  "keywords": ["sqlite", "admin", "wasm", "astro", "solid"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@astrojs/solid-js": "^4.4.3",
+    "astro": "^5.1.5",
+    "solid-js": "^1.9.3",
+    "sql.js": "^1.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@typescript-eslint/eslint-plugin": "^8.18.2",
+    "@typescript-eslint/parser": "^8.18.2",
+    "eslint": "^9.17.0",
+    "prettier": "^3.4.2",
+    "prettier-plugin-astro": "^0.14.1",
+    "typescript": "^5.7.2"
+  }
+}
